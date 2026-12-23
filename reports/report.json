@@ -1,0 +1,811 @@
+{
+  "source": "Olist historical CSVs",
+  "kpi": {
+    "orders": 96478,
+    "gmv": 13221498.11,
+    "delivery_days": 12.496848761272934,
+    "late_rate": 0.06773090079817559,
+    "repeat_rate": 0.03000278497825575
+  },
+  "monthly": [
+    {
+      "month": "2016-09",
+      "gmv": 134.97,
+      "orders": 1
+    },
+    {
+      "month": "2016-10",
+      "gmv": 40325.11,
+      "orders": 265
+    },
+    {
+      "month": "2016-12",
+      "gmv": 10.9,
+      "orders": 1
+    },
+    {
+      "month": "2017-01",
+      "gmv": 111798.36,
+      "orders": 750
+    },
+    {
+      "month": "2017-02",
+      "gmv": 234223.4,
+      "orders": 1653
+    },
+    {
+      "month": "2017-03",
+      "gmv": 359198.85,
+      "orders": 2546
+    },
+    {
+      "month": "2017-04",
+      "gmv": 340669.68,
+      "orders": 2303
+    },
+    {
+      "month": "2017-05",
+      "gmv": 489338.25,
+      "orders": 3546
+    },
+    {
+      "month": "2017-06",
+      "gmv": 421923.37,
+      "orders": 3135
+    },
+    {
+      "month": "2017-07",
+      "gmv": 481604.52,
+      "orders": 3872
+    },
+    {
+      "month": "2017-08",
+      "gmv": 554699.7,
+      "orders": 4193
+    },
+    {
+      "month": "2017-09",
+      "gmv": 607399.67,
+      "orders": 4150
+    },
+    {
+      "month": "2017-10",
+      "gmv": 648247.65,
+      "orders": 4478
+    },
+    {
+      "month": "2017-11",
+      "gmv": 987765.37,
+      "orders": 7289
+    },
+    {
+      "month": "2017-12",
+      "gmv": 726033.1900000001,
+      "orders": 5513
+    },
+    {
+      "month": "2018-01",
+      "gmv": 924645.0,
+      "orders": 7069
+    },
+    {
+      "month": "2018-02",
+      "gmv": 826437.13,
+      "orders": 6555
+    },
+    {
+      "month": "2018-03",
+      "gmv": 953356.25,
+      "orders": 7003
+    },
+    {
+      "month": "2018-04",
+      "gmv": 973534.09,
+      "orders": 6798
+    },
+    {
+      "month": "2018-05",
+      "gmv": 977544.6900000001,
+      "orders": 6749
+    },
+    {
+      "month": "2018-06",
+      "gmv": 856077.86,
+      "orders": 6099
+    },
+    {
+      "month": "2018-07",
+      "gmv": 867953.46,
+      "orders": 6159
+    },
+    {
+      "month": "2018-08",
+      "gmv": 838576.64,
+      "orders": 6351
+    }
+  ],
+  "state": [
+    {
+      "state": "AC",
+      "orders": 80,
+      "late_rate": 0.0375,
+      "delivery_days": 21.0
+    },
+    {
+      "state": "AL",
+      "orders": 397,
+      "late_rate": 0.2141057934508816,
+      "delivery_days": 24.50125944584383
+    },
+    {
+      "state": "AM",
+      "orders": 145,
+      "late_rate": 0.027586206896551724,
+      "delivery_days": 26.358620689655172
+    },
+    {
+      "state": "AP",
+      "orders": 67,
+      "late_rate": 0.029850746268656716,
+      "delivery_days": 27.17910447761194
+    },
+    {
+      "state": "BA",
+      "orders": 3256,
+      "late_rate": 0.12162162162162163,
+      "delivery_days": 19.278562653562652
+    },
+    {
+      "state": "CE",
+      "orders": 1279,
+      "late_rate": 0.1376075058639562,
+      "delivery_days": 21.200156372165754
+    },
+    {
+      "state": "DF",
+      "orders": 2080,
+      "late_rate": 0.05673076923076923,
+      "delivery_days": 12.899038461538462
+    },
+    {
+      "state": "ES",
+      "orders": 1995,
+      "late_rate": 0.10726817042606517,
+      "delivery_days": 15.723809523809523
+    },
+    {
+      "state": "GO",
+      "orders": 1957,
+      "late_rate": 0.06540623403168115,
+      "delivery_days": 15.536024527337762
+    },
+    {
+      "state": "MA",
+      "orders": 717,
+      "late_rate": 0.17433751743375175,
+      "delivery_days": 21.511854951185494
+    },
+    {
+      "state": "MG",
+      "orders": 11354,
+      "late_rate": 0.04571076272679232,
+      "delivery_days": 11.944953320415712
+    },
+    {
+      "state": "MS",
+      "orders": 701,
+      "late_rate": 0.09700427960057062,
+      "delivery_days": 15.544935805991441
+    },
+    {
+      "state": "MT",
+      "orders": 886,
+      "late_rate": 0.05981941309255079,
+      "delivery_days": 18.003386004514674
+    },
+    {
+      "state": "PA",
+      "orders": 946,
+      "late_rate": 0.11205073995771671,
+      "delivery_days": 23.725158562367866
+    },
+    {
+      "state": "PB",
+      "orders": 517,
+      "late_rate": 0.10444874274661509,
+      "delivery_days": 20.38878143133462
+    },
+    {
+      "state": "PE",
+      "orders": 1593,
+      "late_rate": 0.096045197740113,
+      "delivery_days": 18.3954802259887
+    },
+    {
+      "state": "PI",
+      "orders": 476,
+      "late_rate": 0.13865546218487396,
+      "delivery_days": 19.394957983193276
+    },
+    {
+      "state": "PR",
+      "orders": 4923,
+      "late_rate": 0.04042250660166565,
+      "delivery_days": 11.938045906967297
+    },
+    {
+      "state": "RJ",
+      "orders": 12350,
+      "late_rate": 0.12105263157894737,
+      "delivery_days": 15.237004048582996
+    },
+    {
+      "state": "RN",
+      "orders": 474,
+      "late_rate": 0.09282700421940929,
+      "delivery_days": 19.223628691983123
+    },
+    {
+      "state": "RO",
+      "orders": 243,
+      "late_rate": 0.02880658436213992,
+      "delivery_days": 19.28395061728395
+    },
+    {
+      "state": "RR",
+      "orders": 41,
+      "late_rate": 0.12195121951219512,
+      "delivery_days": 29.341463414634145
+    },
+    {
+      "state": "RS",
+      "orders": 5345,
+      "late_rate": 0.06081586826347305,
+      "delivery_days": 15.248502994011975
+    },
+    {
+      "state": "SC",
+      "orders": 3546,
+      "late_rate": 0.08206429780033841,
+      "delivery_days": 14.902989283699943
+    },
+    {
+      "state": "SE",
+      "orders": 335,
+      "late_rate": 0.15223880597014924,
+      "delivery_days": 21.46268656716418
+    },
+    {
+      "state": "SP",
+      "orders": 40501,
+      "late_rate": 0.044944930113103174,
+      "delivery_days": 8.70057292438386
+    },
+    {
+      "state": "TO",
+      "orders": 274,
+      "late_rate": 0.09854014598540146,
+      "delivery_days": 17.598540145985403
+    }
+  ],
+  "category": [
+    {
+      "category": "Unknown",
+      "gmv": 170726.63,
+      "orders": 1392,
+      "buyers": 1386,
+      "repeat_buyers": 76
+    },
+    {
+      "category": "agro_industria_e_comercio",
+      "gmv": 70566.1,
+      "orders": 177,
+      "buyers": 176,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "alimentos",
+      "gmv": 28731.15,
+      "orders": 441,
+      "buyers": 436,
+      "repeat_buyers": 21
+    },
+    {
+      "category": "alimentos_bebidas",
+      "gmv": 14942.88,
+      "orders": 221,
+      "buyers": 219,
+      "repeat_buyers": 13
+    },
+    {
+      "category": "artes",
+      "gmv": 23657.3,
+      "orders": 195,
+      "buyers": 195,
+      "repeat_buyers": 7
+    },
+    {
+      "category": "artes_e_artesanato",
+      "gmv": 1814.01,
+      "orders": 23,
+      "buyers": 21,
+      "repeat_buyers": 3
+    },
+    {
+      "category": "artigos_de_festas",
+      "gmv": 4465.1900000000005,
+      "orders": 38,
+      "buyers": 38,
+      "repeat_buyers": 1
+    },
+    {
+      "category": "artigos_de_natal",
+      "gmv": 8737.84,
+      "orders": 125,
+      "buyers": 125,
+      "repeat_buyers": 7
+    },
+    {
+      "category": "audio",
+      "gmv": 50570.6,
+      "orders": 348,
+      "buyers": 347,
+      "repeat_buyers": 14
+    },
+    {
+      "category": "automotivo",
+      "gmv": 578966.65,
+      "orders": 3810,
+      "buyers": 3769,
+      "repeat_buyers": 124
+    },
+    {
+      "category": "bebes",
+      "gmv": 400421.84,
+      "orders": 2809,
+      "buyers": 2783,
+      "repeat_buyers": 111
+    },
+    {
+      "category": "bebidas",
+      "gmv": 21529.84,
+      "orders": 287,
+      "buyers": 282,
+      "repeat_buyers": 23
+    },
+    {
+      "category": "beleza_saude",
+      "gmv": 1233131.72,
+      "orders": 8647,
+      "buyers": 8498,
+      "repeat_buyers": 336
+    },
+    {
+      "category": "brinquedos",
+      "gmv": 471286.48,
+      "orders": 3804,
+      "buyers": 3763,
+      "repeat_buyers": 154
+    },
+    {
+      "category": "cama_mesa_banho",
+      "gmv": 1023434.76,
+      "orders": 9272,
+      "buyers": 9008,
+      "repeat_buyers": 578
+    },
+    {
+      "category": "casa_conforto",
+      "gmv": 58008.450000000004,
+      "orders": 392,
+      "buyers": 391,
+      "repeat_buyers": 29
+    },
+    {
+      "category": "casa_conforto_2",
+      "gmv": 760.27,
+      "orders": 24,
+      "buyers": 23,
+      "repeat_buyers": 1
+    },
+    {
+      "category": "casa_construcao",
+      "gmv": 81407.57,
+      "orders": 483,
+      "buyers": 483,
+      "repeat_buyers": 32
+    },
+    {
+      "category": "cds_dvds_musicais",
+      "gmv": 730.0,
+      "orders": 12,
+      "buyers": 12,
+      "repeat_buyers": 0
+    },
+    {
+      "category": "cine_foto",
+      "gmv": 6674.47,
+      "orders": 63,
+      "buyers": 63,
+      "repeat_buyers": 2
+    },
+    {
+      "category": "climatizacao",
+      "gmv": 53323.56,
+      "orders": 246,
+      "buyers": 244,
+      "repeat_buyers": 18
+    },
+    {
+      "category": "consoles_games",
+      "gmv": 148003.37,
+      "orders": 1018,
+      "buyers": 1014,
+      "repeat_buyers": 33
+    },
+    {
+      "category": "construcao_ferramentas_construcao",
+      "gmv": 142108.49,
+      "orders": 736,
+      "buyers": 732,
+      "repeat_buyers": 33
+    },
+    {
+      "category": "construcao_ferramentas_ferramentas",
+      "gmv": 15903.95,
+      "orders": 97,
+      "buyers": 97,
+      "repeat_buyers": 3
+    },
+    {
+      "category": "construcao_ferramentas_iluminacao",
+      "gmv": 39957.0,
+      "orders": 242,
+      "buyers": 242,
+      "repeat_buyers": 12
+    },
+    {
+      "category": "construcao_ferramentas_jardim",
+      "gmv": 25096.28,
+      "orders": 190,
+      "buyers": 187,
+      "repeat_buyers": 9
+    },
+    {
+      "category": "construcao_ferramentas_seguranca",
+      "gmv": 38773.22,
+      "orders": 159,
+      "buyers": 158,
+      "repeat_buyers": 8
+    },
+    {
+      "category": "cool_stuff",
+      "gmv": 610204.1,
+      "orders": 3559,
+      "buyers": 3543,
+      "repeat_buyers": 109
+    },
+    {
+      "category": "dvds_blu_ray",
+      "gmv": 4542.59,
+      "orders": 56,
+      "buyers": 55,
+      "repeat_buyers": 2
+    },
+    {
+      "category": "eletrodomesticos",
+      "gmv": 78832.48,
+      "orders": 747,
+      "buyers": 688,
+      "repeat_buyers": 72
+    },
+    {
+      "category": "eletrodomesticos_2",
+      "gmv": 107953.95,
+      "orders": 227,
+      "buyers": 222,
+      "repeat_buyers": 9
+    },
+    {
+      "category": "eletronicos",
+      "gmv": 155043.93,
+      "orders": 2517,
+      "buyers": 2507,
+      "repeat_buyers": 73
+    },
+    {
+      "category": "eletroportateis",
+      "gmv": 182754.12,
+      "orders": 609,
+      "buyers": 606,
+      "repeat_buyers": 22
+    },
+    {
+      "category": "esporte_lazer",
+      "gmv": 954852.55,
+      "orders": 7530,
+      "buyers": 7341,
+      "repeat_buyers": 386
+    },
+    {
+      "category": "fashion_bolsas_e_acessorios",
+      "gmv": 149329.39,
+      "orders": 1820,
+      "buyers": 1757,
+      "repeat_buyers": 155
+    },
+    {
+      "category": "fashion_calcados",
+      "gmv": 23001.46,
+      "orders": 235,
+      "buyers": 234,
+      "repeat_buyers": 17
+    },
+    {
+      "category": "fashion_esporte",
+      "gmv": 2094.52,
+      "orders": 26,
+      "buyers": 26,
+      "repeat_buyers": 2
+    },
+    {
+      "category": "fashion_roupa_feminina",
+      "gmv": 2634.94,
+      "orders": 36,
+      "buyers": 36,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "fashion_roupa_infanto_juvenil",
+      "gmv": 519.95,
+      "orders": 7,
+      "buyers": 7,
+      "repeat_buyers": 1
+    },
+    {
+      "category": "fashion_roupa_masculina",
+      "gmv": 10452.33,
+      "orders": 106,
+      "buyers": 104,
+      "repeat_buyers": 10
+    },
+    {
+      "category": "fashion_underwear_e_moda_praia",
+      "gmv": 9305.95,
+      "orders": 117,
+      "buyers": 117,
+      "repeat_buyers": 8
+    },
+    {
+      "category": "ferramentas_jardim",
+      "gmv": 470495.27999999997,
+      "orders": 3448,
+      "buyers": 3420,
+      "repeat_buyers": 156
+    },
+    {
+      "category": "flores",
+      "gmv": 1110.04,
+      "orders": 29,
+      "buyers": 29,
+      "repeat_buyers": 0
+    },
+    {
+      "category": "fraldas_higiene",
+      "gmv": 1500.79,
+      "orders": 25,
+      "buyers": 24,
+      "repeat_buyers": 1
+    },
+    {
+      "category": "industria_comercio_e_negocios",
+      "gmv": 38498.81,
+      "orders": 232,
+      "buyers": 230,
+      "repeat_buyers": 8
+    },
+    {
+      "category": "informatica_acessorios",
+      "gmv": 888724.61,
+      "orders": 6530,
+      "buyers": 6405,
+      "repeat_buyers": 270
+    },
+    {
+      "category": "instrumentos_musicais",
+      "gmv": 184315.74,
+      "orders": 611,
+      "buyers": 607,
+      "repeat_buyers": 19
+    },
+    {
+      "category": "la_cuisine",
+      "gmv": 2054.99,
+      "orders": 13,
+      "buyers": 13,
+      "repeat_buyers": 2
+    },
+    {
+      "category": "livros_importados",
+      "gmv": 4418.86,
+      "orders": 50,
+      "buyers": 49,
+      "repeat_buyers": 2
+    },
+    {
+      "category": "livros_interesse_geral",
+      "gmv": 45302.15,
+      "orders": 496,
+      "buyers": 490,
+      "repeat_buyers": 15
+    },
+    {
+      "category": "livros_tecnicos",
+      "gmv": 18702.23,
+      "orders": 256,
+      "buyers": 255,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "malas_acessorios",
+      "gmv": 138701.63,
+      "orders": 1019,
+      "buyers": 1013,
+      "repeat_buyers": 40
+    },
+    {
+      "category": "market_place",
+      "gmv": 27795.77,
+      "orders": 274,
+      "buyers": 273,
+      "repeat_buyers": 12
+    },
+    {
+      "category": "moveis_colchao_e_estofado",
+      "gmv": 4323.38,
+      "orders": 37,
+      "buyers": 37,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "moveis_cozinha_area_de_servico_jantar_e_jardim",
+      "gmv": 45531.98,
+      "orders": 241,
+      "buyers": 241,
+      "repeat_buyers": 11
+    },
+    {
+      "category": "moveis_decoracao",
+      "gmv": 711927.6900000001,
+      "orders": 6307,
+      "buyers": 6178,
+      "repeat_buyers": 445
+    },
+    {
+      "category": "moveis_escritorio",
+      "gmv": 268154.31,
+      "orders": 1254,
+      "buyers": 1245,
+      "repeat_buyers": 42
+    },
+    {
+      "category": "moveis_quarto",
+      "gmv": 19051.8,
+      "orders": 90,
+      "buyers": 86,
+      "repeat_buyers": 7
+    },
+    {
+      "category": "moveis_sala",
+      "gmv": 67350.7,
+      "orders": 414,
+      "buyers": 407,
+      "repeat_buyers": 30
+    },
+    {
+      "category": "musica",
+      "gmv": 6034.35,
+      "orders": 38,
+      "buyers": 38,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "papelaria",
+      "gmv": 223788.69,
+      "orders": 2264,
+      "buyers": 2250,
+      "repeat_buyers": 83
+    },
+    {
+      "category": "pc_gamer",
+      "gmv": 1306.95,
+      "orders": 7,
+      "buyers": 7,
+      "repeat_buyers": 1
+    },
+    {
+      "category": "pcs",
+      "gmv": 218684.14,
+      "orders": 177,
+      "buyers": 176,
+      "repeat_buyers": 3
+    },
+    {
+      "category": "perfumaria",
+      "gmv": 390144.65,
+      "orders": 3086,
+      "buyers": 3050,
+      "repeat_buyers": 136
+    },
+    {
+      "category": "pet_shop",
+      "gmv": 211695.64,
+      "orders": 1688,
+      "buyers": 1667,
+      "repeat_buyers": 81
+    },
+    {
+      "category": "portateis_casa_forno_e_cafe",
+      "gmv": 46589.56,
+      "orders": 72,
+      "buyers": 72,
+      "repeat_buyers": 1
+    },
+    {
+      "category": "portateis_cozinha_e_preparadores_de_alimentos",
+      "gmv": 3933.63,
+      "orders": 13,
+      "buyers": 13,
+      "repeat_buyers": 0
+    },
+    {
+      "category": "relogios_presentes",
+      "gmv": 1166176.98,
+      "orders": 5495,
+      "buyers": 5421,
+      "repeat_buyers": 199
+    },
+    {
+      "category": "seguros_e_servicos",
+      "gmv": 283.28999999999996,
+      "orders": 2,
+      "buyers": 2,
+      "repeat_buyers": 0
+    },
+    {
+      "category": "sinalizacao_e_seguranca",
+      "gmv": 21315.05,
+      "orders": 138,
+      "buyers": 137,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "tablets_impressao_imagem",
+      "gmv": 7528.41,
+      "orders": 79,
+      "buyers": 79,
+      "repeat_buyers": 4
+    },
+    {
+      "category": "telefonia",
+      "gmv": 309860.23,
+      "orders": 4093,
+      "buyers": 4047,
+      "repeat_buyers": 137
+    },
+    {
+      "category": "telefonia_fixa",
+      "gmv": 55315.21,
+      "orders": 212,
+      "buyers": 212,
+      "repeat_buyers": 11
+    },
+    {
+      "category": "utilidades_domesticas",
+      "gmv": 615628.69,
+      "orders": 5743,
+      "buyers": 5681,
+      "repeat_buyers": 279
+    }
+  ]
+}

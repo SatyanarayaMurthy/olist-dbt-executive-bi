@@ -1,0 +1,9 @@
+name: olist_executive
+version: '1.0.0'
+config-version: 2
+profile: olist_executive
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  olist_executive:
+    +materialized: table
